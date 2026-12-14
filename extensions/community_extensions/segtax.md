@@ -395,6 +395,12 @@ Source : AdCOM [https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/maste
       <td>602-609</td><td>Held for future Chromium Topics API taxonomies</td>
       </tr>
     <tr>
+      <td>660-670</td>
+      <td>
+	WPP Open Intelligence Audience Taxonomy
+      </td>
+    </tr>
+    <tr>
       <td>700</td>
       </td>
       <td>
