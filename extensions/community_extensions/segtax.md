@@ -393,7 +393,7 @@ Source : AdCOM [https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/maste
     <tr>
       <td>660-670</td>
       <td>
-	Open Intelligence Custom Audience Taxonomy
+	WPP Open Intelligence Audience Taxonomy
       </td>
     </tr>
     <tr>
