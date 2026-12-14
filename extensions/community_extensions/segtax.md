@@ -184,7 +184,7 @@ Source : AdCOM [https://github.com/InteractiveAdvertisingBureau/AdCOM/blob/maste
     </tr>
     <tr>
       <td>509</td>
-      <td>Panxo AI-Audience Taxonomy 1.0 - More info - <a href="https://specs.panxo.ai/taxonomy.html">https://specs.panxo.ai/taxonomy.html</a></td>
+      <td>Panxo Audience Taxonomy 2.0 - More info - <a href="https://developers.panxo.ai/endpoints/audience-taxonomy">https://developers.panxo.ai/endpoints/audience-taxonomy</a></td>
     </tr>
 	<tr>
       <td>510</td>
